@@ -1,0 +1,5 @@
+streamlit
+openai-whisper
+python-docx
+deep-translator
+ffmpeg-python
